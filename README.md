@@ -1,6 +1,3 @@
-# JavaScript
-A code repo for javascript series
-
 A .js file is treated as source code.
 
 Earlier, JavaScript code was usually written inside index.html using the <script> tag.
@@ -58,4 +55,69 @@ Click Next → Install
 
 To check the Node.js version, run the following command in the terminal:
 node -v
+
+====
+variables:
+Variables store values in memory so we can reuse them in code.
+We declare variables using const, let, or var (older).
+const → cannot be reassigned (you can’t give it a new value).
+Important: if const is an object/array, you can still change its inside values (mutate), but you can’t reassign the whole object.
+let → can be reassigned (value can be changed later).
+var → old style, function-scoped; avoid using it in modern JS unless required.
+
+Output / printing:
+console.log() is used to print output in the browser console / terminal, not directly on the screen UI.
+console.table([{ id, email }]) prints data in a table format.
+You can also do: console.table([id, email]) but it will show as a simple list; objects look nicer.
+
+=====
+JavaScript Data Types:
+Primitive Types:
+
+number
+Stores numeric values (integers + decimals)
+Safe integer range: −(2⁵³ − 1) to +(2⁵³ − 1)
+Example: let age = 23
+
+bigint
+Used for very large integers beyond number limit
+Example: let big = 123456789012345678901234567890n
+
+string
+Text values
+Can use " ", ' ', or ` `
+Example: let name = "Priyanka"
+
+boolean
+Logical values → true / false
+
+null
+Intentional empty value
+Means “nothing / intentionally empty”
+Example: let state = null
+
+undefined
+Variable is declared but no value assigned
+Example: let state;
+
+symbol
+Used to create unique identifiers
+Example: let id = Symbol("123")
+
+
+Non-Primitive:
+
+object
+Stores collections of data
+Example:
+let user = {
+  name: "Priyanka",
+  age: 24
+};
+
+Important Notes
+typeof null → "object" (this is a JavaScript bug but accepted behavior)
+typeof undefined → **"undefined"
+
+=======
 
